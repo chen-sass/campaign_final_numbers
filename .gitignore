@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data
+data/
+results/
+
+# Environments
+.env
+venv/
+env/
+
+# System/IDE
+.DS_Store
+.vscode/
+
+# Temporary Files
+~$*
